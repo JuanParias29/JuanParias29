@@ -1,116 +1,109 @@
+<!-- ===================== ANIMATED HEADER ===================== -->
 <p align="center">
   <img
-    src="./.github/Banner.png"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Juan%20Pablo%20Arias&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20Time%20Series%20%7C%20ML%20%7C%20NLP&descAlignY=58&descSize=18"
     alt="Juan Pablo Arias — Data Scientist"
     width="100%"
   />
 </p>
 
-<h1 align="center">Hi, I'm Juan Pablo Arias 👋</h1>
-
-<h3 align="center">
-  Data Scientist | Time Series Forecasting | Machine Learning | NLP
-</h3>
+<!-- ===================== TYPING TEXT ===================== -->
+<p align="center">
+  <a href="https://github.com/JuanParias29">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Time+Series+Forecasting+%F0%9F%93%88;Machine+Learning+%26+MLOps+%E2%9A%99%EF%B8%8F;Natural+Language+Processing+%F0%9F%A7%A0;President+of+Jarvis+NLP+%26+AI+Research+Group;Building+data+solutions+that+improve+decisions"
+      alt="Typing SVG"
+    />
+  </a>
+</p>
 
 <p align="center">
-  Building predictive and intelligent data solutions that support better decisions.
+  <img src="https://komarev.com/ghpvc/?username=JuanParias29&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/JuanParias29?label=Followers&style=flat-square&color=38BDF8" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/JuanParias29?affiliations=OWNER&label=Stars&style=flat-square&color=60A5FA" alt="Stars" />
 </p>
 
+---
+
+## 👋 About Me
+
+I'm a data scientist who turns time series, text and tabular data into forecasts and models that support better decisions. I lead an NLP research group and care about reproducible, production-ready machine learning.
+
+```mermaid
+flowchart LR
+    A["📥 Data"] --> B["🧹 Cleaning &<br/>Feature engineering"]
+    B --> C["🧠 Modeling"]
+    C --> D["📊 Evaluation"]
+    D --> E["🚀 Deployment &<br/>Monitoring"]
+    E -.->|"feedback"| A
+```
+
+| Focus area | What I work on |
+|---|---|
+| 📈 **Time Series Forecasting** | Predicting demand and key indicators to support planning and decision-making |
+| 🧠 **Natural Language Processing** | Text classification, information extraction and semantic analysis with Transformers |
+| 🤖 **Machine Learning** | Predictive modeling and reproducible pipelines with experiment tracking |
+| ⚙️ **MLOps & Generative AI** | Currently exploring production-ready ML systems and generative AI |
+
+🤝 Open to research collaborations and data science projects.
 
 ---
 
-## 👨‍💻 About Me
+## 💼 Experience & Leadership
 
-I am a Data Scientist focused on time series forecasting, predictive modeling,
-Machine Learning and Natural Language Processing.
-
-- 🔭 Currently working on forecasting and applied AI projects
-- 🌱 Exploring MLOps, generative AI and production-ready ML systems
-- 👥 President of the JarvisLab NLP Research Group
-- 🎓 Teaching Assistant in NLP and Software Engineering
-- 🤝 Open to research collaborations and data science projects
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Time Series Forecasting](ENLACE) | Forecasting system for predicting demand or relevant indicators. | Python, Pandas, scikit-learn |
-| [NLP Project](ENLACE) | NLP solution for text classification, information extraction or semantic analysis. | Python, NLP, Transformers |
-| [Machine Learning Pipeline](ENLACE) | Reproducible ML pipeline with experiment tracking and deployment. | MLflow, Docker, FastAPI |
-
-## 💼 Experience
-
-- Administrative Assistant — Software Engineering Section
-- Teaching Assistant — Natural Language Processing
-- Teaching Assistant — Software Engineering
-
-## 🧭 Leadership & Communities
-
-- President — JarvisLab NLP Research Group
-- Vice President — IEEE Computational Intelligence Society
-- Member — IEEE Computer Society
+| | Role |
+|---|---|
+| 🧠 | **President** — Jarvis NLP & AI Research Group |
+| 🤖 | **President** — IEEE Computational Intelligence Society |
+| 🎓 | **Teaching Assistant** — Natural Language Processing |
+| 🎓 | **Teaching Assistant** — Foundations of Software Engineering |
+| 🗂️ | **Administrative Assistant** — Software Engineering Section |
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<p>
+  <img src="https://skillicons.dev/icons?i=py,r,java&perline=3" alt="Python, R, Java" />
 </p>
 
-### Data Science & Machine Learning
+**Data Science & Machine Learning**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy&perline=4" alt="TensorFlow, scikit-learn, Pandas, NumPy" />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
 </p>
 
-### Databases
+**Databases**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=3" alt="PostgreSQL, MySQL, MongoDB" />
 </p>
 
-### Tools
+**Tools & Deployment**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,fastapi&perline=4" alt="Docker, Git, GitHub, FastAPI" />
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+## 📊 GitHub Analytics
+
+<!--
+  These two images are generated by the workflow in .github/workflows/metrics.yml
+  and committed to this repository, so they do not depend on any external service.
+  They appear after the workflow runs for the first time.
+-->
 
 <p align="center">
-  <img
-    width="48%"
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=JuanParias29&theme=transparent&hide_border=true&ring=38BDF8&fire=60A5FA&currStreakLabel=E2E8F0&sideLabels=E2E8F0&dates=94A3B8"
-    alt="GitHub Streak"
-  />
+  <img src="./metrics.languages.svg" alt="Most used languages" width="95%" />
 </p>
 
----
-
-# 🟦 GitHub Contributions
-
 <p align="center">
-  <img
-    width="95%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JuanParias29&theme=github_dark"
-    alt="GitHub Contribution Summary"
-  />
+  <img src="./metrics.calendar.svg" alt="3D contribution calendar" width="95%" />
 </p>
 
 <p align="center">
@@ -129,4 +122,20 @@ Machine Learning and Natural Language Processing.
       alt="GitHub Contribution Snake"
     />
   </picture>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/JuanParias29"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer" />
 </p>
