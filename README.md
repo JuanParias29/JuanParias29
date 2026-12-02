@@ -1,7 +1,7 @@
 <!-- ===================== ANIMATED HEADER ===================== -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Juan%20Pablo%20Arias&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20Time%20Series%20%7C%20ML%20%7C%20NLP&descAlignY=58&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=230&section=header&text=Juan%20Pablo%20Arias&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20Time%20Series%20%7C%20ML%20%7C%20NLP&descAlignY=58&descSize=18"
     alt="Juan Pablo Arias — Data Scientist"
     width="100%"
   />
@@ -27,29 +27,11 @@
 
 ## 👋 About Me
 
-I'm a data scientist who turns time series, text and tabular data into forecasts and models that support better decisions. I lead an NLP research group and care about reproducible, production-ready machine learning.
-
-```mermaid
-flowchart LR
-    A["📥 Data"] --> B["🧹 Cleaning &<br/>Feature engineering"]
-    B --> C["🧠 Modeling"]
-    C --> D["📊 Evaluation"]
-    D --> E["🚀 Deployment &<br/>Monitoring"]
-    E -.->|"feedback"| A
-```
-
-| Focus area | What I work on |
-|---|---|
-| 📈 **Time Series Forecasting** | Predicting demand and key indicators to support planning and decision-making |
-| 🧠 **Natural Language Processing** | Text classification, information extraction and semantic analysis with Transformers |
-| 🤖 **Machine Learning** | Predictive modeling and reproducible pipelines with experiment tracking |
-| ⚙️ **MLOps & Generative AI** | Currently exploring production-ready ML systems and generative AI |
-
-🤝 Open to research collaborations and data science projects.
+I'm a data scientist who turns time series, text and tabular data into forecasts and models that support better decisions. I lead an NLP research group and care about reproducible, production-ready machine learning. 🤝 Open to research collaborations and data science projects.
 
 ---
 
-## 💼 Experience & Leadership
+## 💼 Experience
 
 | | Role |
 |---|---|
@@ -63,29 +45,16 @@ flowchart LR
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,r,java&perline=3" alt="Python, R, Java" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,r,java,tensorflow,sklearn,postgres,mongodb,githubactions,docker,git,discord,notion,aws,github,linux,vscode&perline=8" alt="Tech stack" />
+  </a>
 </p>
 
-**Data Science & Machine Learning**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy&perline=4" alt="TensorFlow, scikit-learn, Pandas, NumPy" />
+<p align="center">
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=3" alt="PostgreSQL, MySQL, MongoDB" />
-</p>
-
-**Tools & Deployment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,fastapi&perline=4" alt="Docker, Git, GitHub, FastAPI" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
 ---
@@ -129,13 +98,11 @@ flowchart LR
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/JuanParias29"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+  <a href="https://github.com/JuanParias29"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/juanp-arias-data-scientist/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ariasj.u@javeriana.edu.co"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=110&section=footer" width="100%" alt="footer" />
 </p>
